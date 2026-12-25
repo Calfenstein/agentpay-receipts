@@ -1,0 +1,34 @@
+{
+  "network": "stellar-testnet",
+  "payer": "GAHKMTJ5PM6KM5D34IAV4Q3RMPV3QBMQLLEXCLDBDZ32PISDJ3I4M75Z",
+  "payee": "GDS5ELOR3VWVNZLY4JLUQHFMC2X3PNY5SICXEY24X6KHX26CKHJKJLLQ",
+  "amount_xlm": 0.5,
+  "tx_hash": "86b27345fb5bdc77d3e65db0fae3462c7669f67b896345bddd55677b22a60030",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/86b27345fb5bdc77d3e65db0fae3462c7669f67b896345bddd55677b22a60030",
+  "memo_hash": "ba6154636fe9f8c866706c342cb01367ef0bd49c733670c4b0607a0a35dd450d",
+  "receipts": [
+    {
+      "seq": 0,
+      "payer": "GAHKMTJ5PM6KM5D34IAV4Q3RMPV3QBMQLLEXCLDBDZ32PISDJ3I4M75Z",
+      "payee": "GDS5ELOR3VWVNZLY4JLUQHFMC2X3PNY5SICXEY24X6KHX26CKHJKJLLQ",
+      "amount_xlm": 0.5,
+      "api": "api:demo-scrape",
+      "tx": "intent-anchored-in-memo",
+      "ts": 1798208890,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "ba6154636fe9f8c866706c342cb01367ef0bd49c733670c4b0607a0a35dd450d"
+    },
+    {
+      "seq": 1,
+      "payer": "GAHKMTJ5PM6KM5D34IAV4Q3RMPV3QBMQLLEXCLDBDZ32PISDJ3I4M75Z",
+      "payee": "GDS5ELOR3VWVNZLY4JLUQHFMC2X3PNY5SICXEY24X6KHX26CKHJKJLLQ",
+      "amount_xlm": 0.0,
+      "api": "settlement",
+      "tx": "86b27345fb5bdc77d3e65db0fae3462c7669f67b896345bddd55677b22a60030",
+      "ts": 1798208919,
+      "prev": "ba6154636fe9f8c866706c342cb01367ef0bd49c733670c4b0607a0a35dd450d",
+      "hash": "bd2bf519da312ce118ad9b91de0c0049f870971deb0ea87e0c2277c7cb4ffa07"
+    }
+  ],
+  "verified": true
+}

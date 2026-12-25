@@ -1,0 +1,5 @@
+[1] 2 payments receipted, total 1.7 / 2.0 XLM, chain verifies: True
+[2] overspend refused before signing: budget guard: 1.7+0.5 XLM exceeds allowance 2.0 XLM; payment refused before signing
+[3] export.json re-verified offline: True
+[4] tampered copy verifies: False (must be False)
+Next: python3 verify_cli.py export.json  |  python3 test_agentpay.py

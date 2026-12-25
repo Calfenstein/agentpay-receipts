@@ -1,0 +1,2 @@
+# Only needed for testnet_demo.py; agentpay.py / verify_cli.py are stdlib-only.
+stellar-sdk
